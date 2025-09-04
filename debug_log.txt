@@ -1,0 +1,7696 @@
+Before Destroy: Array
+(
+    [user_id] => 1
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Before Destroy: Array
+(
+    [user_id] => 1
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Before Destroy: Array
+(
+    [user_id] => 1
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Before Destroy: Array
+(
+    [user_id] => 1
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Before Destroy: Array
+(
+    [user_id] => 1
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Before Destroy: Array
+(
+    [user_id] => 1
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Before Destroy: Array
+(
+    [user_id] => 1
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Before Destroy: Array
+(
+    [user_id] => 3
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Customers Fetched: 1
+Providers Fetched: 1
+Customers Fetched: 1
+Providers Fetched: 1
+Customers Fetched: 1
+Providers Fetched: 1
+Customers Fetched: 1
+Providers Fetched: 1
+Customers Fetched: 1
+Providers Fetched: 1
+Customers Fetched: 1
+Providers Fetched: 1
+Customers Fetched: 1
+Providers Fetched: 1
+Customers Fetched: 1
+Providers Fetched: 1
+Customers Fetched: 1
+Providers Fetched: 1
+Customers Fetched: 1
+Providers Fetched: 1
+Customers Fetched: 1
+Providers Fetched: 1
+Customers Fetched: 1
+Providers Fetched: 1
+Customers Fetched: 1
+Providers Fetched: 1
+Customers Fetched: 1
+Providers Fetched: 1
+Customers Fetched: 3
+Providers Fetched: 3
+Customers Fetched: 3
+Providers Fetched: 3
+Customers Fetched: 3
+Providers Fetched: 3
+Customers Query Executed
+Customers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 4
+            [email] => n@g.com
+            [role] => customer
+        )
+
+    [1] => Array
+        (
+            [id] => 5
+            [email] => customer1@example.com
+            [role] => customer
+        )
+
+    [2] => Array
+        (
+            [id] => 6
+            [email] => customer2@example.com
+            [role] => customer
+        )
+
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 3
+            [email] => p@g.com
+            [role] => provider
+        )
+
+    [1] => Array
+        (
+            [id] => 7
+            [email] => provider1@example.com
+            [role] => provider
+        )
+
+    [2] => Array
+        (
+            [id] => 8
+            [email] => provider2@example.com
+            [role] => provider
+        )
+
+)
+
+Num Customers: 3
+Num Providers: 3
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: dashboard
+Customers Query Executed
+Customers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 4
+            [email] => n@g.com
+            [role] => customer
+        )
+
+    [1] => Array
+        (
+            [id] => 5
+            [email] => customer1@example.com
+            [role] => customer
+        )
+
+    [2] => Array
+        (
+            [id] => 6
+            [email] => customer2@example.com
+            [role] => customer
+        )
+
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 3
+            [email] => p@g.com
+            [role] => provider
+        )
+
+    [1] => Array
+        (
+            [id] => 7
+            [email] => provider1@example.com
+            [role] => provider
+        )
+
+    [2] => Array
+        (
+            [id] => 8
+            [email] => provider2@example.com
+            [role] => provider
+        )
+
+)
+
+Num Customers: 3
+Num Providers: 3
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: customers
+Customers Query Executed
+Customers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 4
+            [email] => n@g.com
+            [role] => customer
+        )
+
+    [1] => Array
+        (
+            [id] => 5
+            [email] => customer1@example.com
+            [role] => customer
+        )
+
+    [2] => Array
+        (
+            [id] => 6
+            [email] => customer2@example.com
+            [role] => customer
+        )
+
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 3
+            [email] => p@g.com
+            [role] => provider
+        )
+
+    [1] => Array
+        (
+            [id] => 7
+            [email] => provider1@example.com
+            [role] => provider
+        )
+
+    [2] => Array
+        (
+            [id] => 8
+            [email] => provider2@example.com
+            [role] => provider
+        )
+
+)
+
+Num Customers: 3
+Num Providers: 3
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: providers
+Customers Query Executed
+Customers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 4
+            [email] => n@g.com
+            [role] => customer
+        )
+
+    [1] => Array
+        (
+            [id] => 5
+            [email] => customer1@example.com
+            [role] => customer
+        )
+
+    [2] => Array
+        (
+            [id] => 6
+            [email] => customer2@example.com
+            [role] => customer
+        )
+
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 3
+            [email] => p@g.com
+            [role] => provider
+        )
+
+    [1] => Array
+        (
+            [id] => 7
+            [email] => provider1@example.com
+            [role] => provider
+        )
+
+    [2] => Array
+        (
+            [id] => 8
+            [email] => provider2@example.com
+            [role] => provider
+        )
+
+)
+
+Num Customers: 3
+Num Providers: 3
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: customers
+Customers Query Executed
+Customers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 5
+            [email] => customer1@example.com
+            [role] => customer
+        )
+
+    [1] => Array
+        (
+            [id] => 6
+            [email] => customer2@example.com
+            [role] => customer
+        )
+
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 3
+            [email] => p@g.com
+            [role] => provider
+        )
+
+    [1] => Array
+        (
+            [id] => 7
+            [email] => provider1@example.com
+            [role] => provider
+        )
+
+    [2] => Array
+        (
+            [id] => 8
+            [email] => provider2@example.com
+            [role] => provider
+        )
+
+)
+
+Num Customers: 2
+Num Providers: 3
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: customers
+Customers Query Executed
+Customers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 6
+            [email] => customer2@example.com
+            [role] => customer
+        )
+
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 3
+            [email] => p@g.com
+            [role] => provider
+        )
+
+    [1] => Array
+        (
+            [id] => 7
+            [email] => provider1@example.com
+            [role] => provider
+        )
+
+    [2] => Array
+        (
+            [id] => 8
+            [email] => provider2@example.com
+            [role] => provider
+        )
+
+)
+
+Num Customers: 1
+Num Providers: 3
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: customers
+Customers Query Executed
+Customers Fetched: Array
+(
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 3
+            [email] => p@g.com
+            [role] => provider
+        )
+
+    [1] => Array
+        (
+            [id] => 7
+            [email] => provider1@example.com
+            [role] => provider
+        )
+
+    [2] => Array
+        (
+            [id] => 8
+            [email] => provider2@example.com
+            [role] => provider
+        )
+
+)
+
+Num Customers: 0
+Num Providers: 3
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: customers
+Customers Query Executed
+Customers Fetched: Array
+(
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 3
+            [email] => p@g.com
+            [role] => provider
+        )
+
+    [1] => Array
+        (
+            [id] => 7
+            [email] => provider1@example.com
+            [role] => provider
+        )
+
+    [2] => Array
+        (
+            [id] => 8
+            [email] => provider2@example.com
+            [role] => provider
+        )
+
+)
+
+Num Customers: 0
+Num Providers: 3
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: customers
+Customers Query Executed
+Customers Fetched: Array
+(
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 3
+            [email] => p@g.com
+            [role] => provider
+        )
+
+    [1] => Array
+        (
+            [id] => 7
+            [email] => provider1@example.com
+            [role] => provider
+        )
+
+    [2] => Array
+        (
+            [id] => 8
+            [email] => provider2@example.com
+            [role] => provider
+        )
+
+)
+
+Num Customers: 0
+Num Providers: 3
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: customers
+Customers Query Executed
+Customers Fetched: Array
+(
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 3
+            [email] => p@g.com
+            [role] => provider
+        )
+
+    [1] => Array
+        (
+            [id] => 7
+            [email] => provider1@example.com
+            [role] => provider
+        )
+
+    [2] => Array
+        (
+            [id] => 8
+            [email] => provider2@example.com
+            [role] => provider
+        )
+
+)
+
+Num Customers: 0
+Num Providers: 3
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: customers
+Before Destroy: Array
+(
+    [user_id] => 1
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verification Failed for admin@gmail.com
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verification Failed for admin@gmail.com
+Login Attempt - Email: a@g.com
+User Found - Email: a@g.com, Role: admin
+Password Verified Successfully for a@g.com
+Customers Query Executed
+Customers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 9
+            [email] => n@g.com
+            [role] => customer
+        )
+
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 7
+            [email] => provider1@example.com
+            [role] => provider
+        )
+
+    [1] => Array
+        (
+            [id] => 8
+            [email] => provider2@example.com
+            [role] => provider
+        )
+
+)
+
+Num Customers: 1
+Num Providers: 2
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: dashboard
+Customers Query Executed
+Customers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 9
+            [email] => n@g.com
+            [role] => customer
+        )
+
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 7
+            [email] => provider1@example.com
+            [role] => provider
+        )
+
+    [1] => Array
+        (
+            [id] => 8
+            [email] => provider2@example.com
+            [role] => provider
+        )
+
+)
+
+Num Customers: 1
+Num Providers: 2
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: customers
+Customers Query Executed
+Customers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 9
+            [email] => n@g.com
+            [role] => customer
+        )
+
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 7
+            [email] => provider1@example.com
+            [role] => provider
+        )
+
+    [1] => Array
+        (
+            [id] => 8
+            [email] => provider2@example.com
+            [role] => provider
+        )
+
+)
+
+Num Customers: 1
+Num Providers: 2
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: providers
+Customers Query Executed
+Customers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 9
+            [email] => n@g.com
+            [role] => customer
+        )
+
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 8
+            [email] => provider2@example.com
+            [role] => provider
+        )
+
+)
+
+Num Customers: 1
+Num Providers: 1
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: providers
+Customers Query Executed
+Customers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 9
+            [email] => n@g.com
+            [role] => customer
+        )
+
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+)
+
+Num Customers: 1
+Num Providers: 0
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: providers
+Customers Query Executed
+Customers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 9
+            [email] => n@g.com
+            [role] => customer
+        )
+
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+)
+
+Num Customers: 1
+Num Providers: 0
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: providers
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => a@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Customers Query Executed
+Customers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 9
+            [email] => n@g.com
+            [role] => customer
+        )
+
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+)
+
+Num Customers: 1
+Num Providers: 0
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: dashboard
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Customers Query Executed
+Customers Fetched: Array
+(
+    [0] => Array
+        (
+            [id] => 9
+            [email] => n@g.com
+            [role] => customer
+        )
+
+)
+
+Providers Query Executed
+Providers Fetched: Array
+(
+)
+
+Num Customers: 1
+Num Providers: 0
+Num Bookings: 2
+Num Services: 2
+Revenue: 3500.00
+Current Page: dashboard
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: j@g.com
+User Found - Email: j@g.com, Role: provider
+Password Verified Successfully for j@g.com
+Before Destroy: Array
+(
+    [user_id] => 13
+    [role] => provider
+    [email] => j@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: j@g.com
+User Found - Email: j@g.com, Role: provider
+Password Verified Successfully for j@g.com
+Before Destroy: Array
+(
+    [user_id] => 13
+    [role] => provider
+    [email] => j@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: j@g.com
+User Found - Email: j@g.com, Role: provider
+Password Verified Successfully for j@g.com
+Before Destroy: Array
+(
+    [user_id] => 13
+    [role] => provider
+    [email] => j@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: j@g.com
+No User Found for Email: j@g.com
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 2
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 2
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 2
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 2
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+            [3] => Array
+                (
+                    [name] => AC switchbox installation
+                    [price] => 249.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+    [user_mobile] => 8788\8\87
+    [user_addresses] => Array
+        (
+            [0] => new
+            [1] => 2
+        )
+
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 2
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+    [user_mobile] => 87877879
+    [user_addresses] => Array
+        (
+            [0] => new
+        )
+
+    [selected_time] => 12:00 - 15:00
+    [selected_day] => Tuesday
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verification Failed for admin@gmail.com
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+            [3] => Array
+                (
+                    [name] => AC switchbox installation
+                    [price] => 249.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+    [applied_coupon] => 
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+    [applied_coupon] => 
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+    [applied_coupon] => Array
+        (
+            [code] => new30
+            [discount_amount] => 45
+        )
+
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+    [applied_coupon] => 
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+    [applied_coupon] => 
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+    [applied_coupon] => 
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 3
+                )
+
+        )
+
+    [last_service_id] => 2
+    [applied_coupon] => 
+    [user_mobile] => 1234567891
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+    [applied_coupon] => 
+    [user_mobile] => 897845698
+    [selected_time] => 09:00 - 12:00
+    [selected_day] => Monday
+    [user_addresses] => Array
+        (
+        )
+
+    [user_address] => new
+    [cart_total] => 150
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+            [3] => Array
+                (
+                    [name] => AC switchbox installation
+                    [price] => 249.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [5] => Array
+                (
+                    [name] => Bath accessory installation
+                    [price] => 69.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 1
+    [applied_coupon] => 
+    [cart_total] => 69
+    [selected_time] => 15:00 - 18:00
+    [selected_day] => Wednesday
+    [user_address] => nkjds
+    [user_phone] => 9879660061
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [5] => Array
+                (
+                    [name] => Bath accessory installation
+                    [price] => 69.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 1
+    [applied_coupon] => 
+    [cart_total] => 69
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [user_phone] => 9878979879
+    [csrf_token] => e9db7ddfd14a4a7525dcf4a8e2dd7f1611c943c6ffd70edeb93d89e756cb26de
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [5] => Array
+                (
+                    [name] => Bath accessory installation
+                    [price] => 69.00
+                    [quantity] => 2
+                )
+
+        )
+
+    [last_service_id] => 1
+    [csrf_token] => bf69be5562ac5e9811654c0633be632bb35c85d116279b45d5f04aaec82afc33
+    [applied_coupon] => 
+    [cart_total] => 138
+    [selected_time] => 09:00 - 12:00
+    [selected_day] => Monday
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => 39b45e35be59342ce662642da1be90cf8b9da574afd499be821b617a5e1fa88b
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => 898da11ea94b8f03b45c2b28184e7390dcd32841abf70379c9f151f9a3f1a387
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 2
+    [csrf_token] => 0426905208bf0321299b03d5eb3cf366428435016b09ad964c652ee026636f23
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 5
+    [csrf_token] => bd13f99a2b69a3144d625bb1bcfe8b8b0fdb4f9f8dd33ce7f2ad9ab8667f0261
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => bc4e87310bc9f5b6dfab7f705e484e4045228300939dacf1a95e859be0b30659
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [5] => Array
+                (
+                    [name] => Bath accessory installation
+                    [price] => 69.00
+                    [quantity] => 1
+                )
+
+            [7] => Array
+                (
+                    [name] => Ceiling-mounted hanger installation
+                    [price] => 399.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 5
+    [csrf_token] => 9d1380eb26a23412003cbfb8d4434a869f052005e108ddd2eceee7d120432de5
+    [applied_coupon] => 
+    [cart_total] => 468
+    [selected_time] => 09:00 - 12:00
+    [selected_day] => Monday
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 5
+    [csrf_token] => 9e5ba95d949ba79c21d3766caab8d3ed667c296c0493b6461dce2e1fd5ed0163
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 5
+    [csrf_token] => bbd945c40b607673091bbc640124d8530f450a402527dd4891b7e44c2b52fb35
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: j@g.com
+User Found - Email: j@g.com, Role: provider
+Password Verified Successfully for j@g.com
+Before Destroy: Array
+(
+    [user_id] => 14
+    [role] => provider
+    [email] => j@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => 52944036d5b21bb06ab11aee51e021b6eea57d89cc66b070f8300682ecb9d8bd
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => 1576a688704f12129a99507b7c0cfabf0cb850ee5101006f229a21c886826bf7
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => d68943876a2b820ba28dfea0869c1958a67a402595f8360a1ea2634960d07976
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => 762c315e79edd0bac3d3d69c0ae3830307dc06ef3694ee91f1d889e7af02ce38
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => 2a7019f496926343aea4131af0170503dd9489bf54b569ea61dcd440b1b940e4
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => fb7745101dcd44d1af58c6d3f47b5a2ce6a0ac85eabca0ce033f5673149f8c7d
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 5
+    [csrf_token] => b56e17a324f3eb1d76af3a3cf14e1a7e3aa0c6dc7428b266b1610ea0067d58df
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: j@g.com
+User Found - Email: j@g.com, Role: provider
+Password Verified Successfully for j@g.com
+Before Destroy: Array
+(
+    [user_id] => 14
+    [role] => provider
+    [email] => j@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => 6327c0ef3e47d73378575a51b62565ff7ffe5d3e9d969229e991f36ef27e45c1
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => dae56b4afc58cf30c656311a0ef5ae5a4b417188fadd50fda57b707fc46a860c
+    [user_address] => ldsmmskldd
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => 6481cc14ff82c32de3c991e79ab869ec599372a6029e3316c73b973a41ce08b7
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 5
+    [csrf_token] => 6e55b2ab10d5fd21996e7b638e40f2eb2ad2999f2798b92dd95de2bf85eb5fb0
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: j@g.com
+User Found - Email: j@g.com, Role: provider
+Password Verified Successfully for j@g.com
+Before Destroy: Array
+(
+    [user_id] => 14
+    [role] => provider
+    [email] => j@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: j@g.com
+User Found - Email: j@g.com, Role: provider
+Password Verified Successfully for j@g.com
+Before Destroy: Array
+(
+    [user_id] => 14
+    [role] => provider
+    [email] => j@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: j@g.com
+User Found - Email: j@g.com, Role: provider
+Password Verified Successfully for j@g.com
+Before Destroy: Array
+(
+    [user_id] => 14
+    [role] => provider
+    [email] => j@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: j@g.com
+User Found - Email: j@g.com, Role: provider
+Password Verified Successfully for j@g.com
+Before Destroy: Array
+(
+    [user_id] => 14
+    [role] => provider
+    [email] => j@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 5
+    [csrf_token] => 585aff9059d5d49139cdbc12d30a9c172b0a8aec0a29e04ff7df416e3199295e
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => 84646f774e5d9a02ba11fcc57edbc40d95915dbd9be4c9aef13048b8c3a224f3
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => 4ad168b0379ee041742bea3dc157bf94665fa545c6fddcf4442779f56f96023d
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [5] => Array
+                (
+                    [name] => Bath accessory installation
+                    [price] => 69.00
+                    [quantity] => 1
+                )
+
+            [7] => Array
+                (
+                    [name] => Ceiling-mounted hanger installation
+                    [price] => 399.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 5
+    [csrf_token] => 8bd7688b6378ff9239dfbaf78c8e8a0d90e6e513855b4c5759b2d0bc5dc1faee
+    [applied_coupon] => 
+    [cart_total] => 468
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 5
+    [csrf_token] => 078aef448eae62592a42291893299c81eadf06113cb754b04f98e0472ed277f1
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: j@g.com
+User Found - Email: j@g.com, Role: provider
+Password Verified Successfully for j@g.com
+Before Destroy: Array
+(
+    [user_id] => 14
+    [role] => provider
+    [email] => j@g.com
+    [csrf_token] => 7f53050fdc3b703319a4084876193dda85dab735da50e76f7a7688588ddffde2
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: j@g.com
+User Found - Email: j@g.com, Role: provider
+Password Verified Successfully for j@g.com
+Before Destroy: Array
+(
+    [user_id] => 14
+    [role] => provider
+    [email] => j@g.com
+    [csrf_token] => 006bc5f1b84fe75eb2ba4068a8e3af1ff6f7d08e3d6870b5efc0ad92daf75320
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => 79a4b1399eb3ba7f00190985f0ba7c31a28ae59136c6a1e0b9fcfcff60cae02c
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+    [csrf_token] => e45a1264dab2f8afd3c6dc0b18604af2df2d6bb8c554f5adabde64be275578d8
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [csrf_token] => cd88a4f4d4a8fa316a2e2037c932ec77b063626620c6b9fb597a412122ed7e90
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [5] => Array
+                (
+                    [name] => Bath accessory installation
+                    [price] => 69.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 1
+    [csrf_token] => 38725c14f2ce7965169cd70a9e035e3d5b81ba1ec2a514b4684afb52f7bcb019
+    [applied_coupon] => 
+    [cart_total] => 69
+    [selected_time] => 09:00 - 12:00
+    [selected_day] => Monday
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => 7e604afefb2375df51254908a8c772038eabbef4f43ceb06192d5e4d7f2aed02
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+    [csrf_token] => 378d4d1733b2562c253d55557ec0ef41b394a46192d8c80f9caf8aa6ee3f62a5
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [csrf_token] => 53cca96c5dbe0a8ab71280b3e50dce8d5d50984a9293f6f9cce3386a456f7a40
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+    [csrf_token] => f940834ff1847b017c656ae1ab893bf609814e321c884a228a270b2861136cfe
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: h@g.com
+User Found - Email: h@g.com, Role: provider
+Password Verified Successfully for h@g.com
+Before Destroy: Array
+(
+    [user_id] => 15
+    [role] => provider
+    [email] => h@g.com
+    [csrf_token] => 9da414ea73b2354d68135c82e6a7857bc8812005155e4ee220f94c237b40c588
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: h@g.com
+User Found - Email: h@g.com, Role: provider
+Password Verified Successfully for h@g.com
+Before Destroy: Array
+(
+    [user_id] => 15
+    [role] => provider
+    [email] => h@g.com
+    [csrf_token] => 415491f9153e3b3bff1e52fce93d5dfa8456b4196ce248a7fc30f96e05514192
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [csrf_token] => c871af1fe52dd172fa6260de9c71cc3fa12a7376facd790b03ff56166b7efa6d
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: h@g.com
+User Found - Email: h@g.com, Role: provider
+Password Verified Successfully for h@g.com
+Before Destroy: Array
+(
+    [user_id] => 15
+    [role] => provider
+    [email] => h@g.com
+    [csrf_token] => 01ac83443184de49f8903acc7f09036c80449979783f985129cc900a316124a7
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => c27d2ba7b74c8020e76a6bb3b44a69a7fb3c728188d4cdc1a6648687314775b2
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [csrf_token] => b1de3ba4fd8d9a8713c79a8c064c9cc7f691d783ea9a1d73c3c6b7e829ed1ea4
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: h@g.com
+User Found - Email: h@g.com, Role: provider
+Password Verified Successfully for h@g.com
+Before Destroy: Array
+(
+    [user_id] => 15
+    [role] => provider
+    [email] => h@g.com
+    [csrf_token] => 43bab68e7cfe4b80e85ef0d1058ba9c09ff5f2af5b2c20960b256fabb253e209
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [csrf_token] => 596d39f1cd0af201ae1a9a9367d135ce8a4977834373fdafc6cc9fad84705057
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => ca6323254252de3deaadb578c2f8bcc0fa6746288a9e79175291d4764041ae76
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => 231a7aadc70c3773cf235c646a50d9e7d09e3791bb61319a1401bf50014b67be
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => 83b599e2bdbd1b096997cc9478d3ab16422995b6dab2c9304ce4671353c1cee6
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+    [csrf_token] => 97a87980aa8a95dd887056019450e99772105cf7ab1fdb5f3af6e5676439454e
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => 75705ce591662e6f44f6e3f4862fd76aa4c1c6e56ff4c30c41b0c4f201c8f327
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+    [csrf_token] => 6478e9d1acf9038125e7a093e96a94399518a21d1c4a14ad00d0e7fe525b6a1d
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => 492f9256070e1a8b70b1bca21bc42c98bbbe76e6da5ca9f403319c3c7c616b52
+    [user_phone] => 9878979879
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+    [csrf_token] => 10b5efa31ec3b0398c009c3fb140cc2c865c9e79e8b61d1f41b9298375aeef2e
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+    [csrf_token] => cb25ae5c71cd610ed5a1cf594b2f1fa8add709aed03feb559ddcc9f4e29a6671
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 11
+    [role] => provider
+    [email] => p@g.com
+    [csrf_token] => 0d9bc248184f450589a58fdf43196fde47884d0ec36372b76d216a950f9f9d40
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [csrf_token] => d7f68bf1d218dc26b7982d5e2e1b6860dc9c0b6b1a9011e1c9262ed5a1d00146
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+    [csrf_token] => 3495487dd5800b48d46c6a3438b34048ccea1fa5097709cda5191964409fb07e
+    [applied_coupon] => 
+    [cart_total] => 150
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 9
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: a@g.com
+No User Found for Email: a@g.com
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [7] => Array
+                (
+                    [name] => Ceiling-mounted hanger installation
+                    [price] => 399.00
+                    [quantity] => 2
+                )
+
+            [5] => Array
+                (
+                    [name] => Bath accessory installation
+                    [price] => 69.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 1
+    [csrf_token] => 2f02e6614dcf0f53829f85ac6b73fc915f4073c5f88b5c1b8df8162532a88418
+    [applied_coupon] => 
+    [cart_total] => 0
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: j@gmail.com
+No User Found for Email: j@gmail.com
+Login Attempt - Email: j@g.com
+User Found - Email: j@g.com, Role: provider
+Password Verified Successfully for j@g.com
+Before Destroy: Array
+(
+    [user_id] => 14
+    [role] => provider
+    [email] => j@g.com
+    [csrf_token] => ca68cb62c36cc13671b12bc2cc272fad59b8acdb40119c4575a399cb337725e4
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+    [csrf_token] => bdcce5653b554ac94764c1b22892834039f03e7028c185cccd402fc1a092b18e
+    [applied_coupon] => 
+    [cart_total] => 150
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => f71612003808adbf4802f5510fc058e040d867a4b91b4e9d82fd6c73cd24f68b
+    [user_phone] => 5631234567
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: h@g.com
+User Found - Email: h@g.com, Role: provider
+Password Verified Successfully for h@g.com
+Before Destroy: Array
+(
+    [user_id] => 15
+    [role] => provider
+    [email] => h@g.com
+    [csrf_token] => 27d639556685c7894dc6a7c31ea04fe7ef358aa6af7f098ec70bf9b44cf76aff
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: h@g.com
+User Found - Email: h@g.com, Role: provider
+Password Verified Successfully for h@g.com
+Login Attempt - Email: h@g.com
+User Found - Email: h@g.com, Role: provider
+Password Verified Successfully for h@g.com
+Before Destroy: Array
+(
+    [user_id] => 15
+    [role] => provider
+    [email] => h@g.com
+    [csrf_token] => d51514968d6f6acf5643737040f193145b83a32c46d16e63751f01eb1e368542
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: h@g.com
+User Found - Email: h@g.com, Role: provider
+Password Verified Successfully for h@g.com
+Before Destroy: Array
+(
+    [user_id] => 15
+    [role] => provider
+    [email] => h@g.com
+    [csrf_token] => 029fcb7430f591228d6296330fdf318670864563eb9ceaceb542da3135e7cfb3
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: j@g.com
+User Found - Email: j@g.com, Role: customer
+Password Verified Successfully for j@g.com
+Before Destroy: Array
+(
+    [user_id] => 19
+    [role] => customer
+    [email] => j@g.com
+    [last_service_id] => 1
+    [csrf_token] => 432755ffaf6651b3aac58f985a17539f2ff01f541c149d57e9a32a978e1edb7b
+    [user_phone] => 1234567890
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [name] => Switchbox installation
+                    [price] => 150.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 2
+    [csrf_token] => b60c9ed28156520bcad2c9c1f26ebcb4a9568bfde9ac48b112ec6499ceb5c428
+    [applied_coupon] => Array
+        (
+            [code] => new20
+            [discount_amount] => 31.598
+        )
+
+    [cart_total] => 118.402
+    [selected_time] => 15:00 - 18:00
+    [selected_day] => Tuesday
+    [user_address] => dcdfcdcdfvbvf
+    [user_phone] => 5631234567
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: j@g.com
+User Found - Email: j@g.com, Role: customer
+Password Verified Successfully for j@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 2
+    [csrf_token] => 93d544feb0f83ba18859e2b118e8491a9ae86201f82a34a6d6332266554aeffd
+    [applied_coupon] => Array
+        (
+            [code] => new20
+            [discount_amount] => 90
+        )
+
+    [cart_total] => 360
+    [selected_time] => 09:00 - 12:00
+    [selected_day] => Monday
+    [user_address] => dcdfcdcdfvbvf
+    [user_phone] => 5631234567
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 5
+    [csrf_token] => 36da661fbe4b4d38ee414cb87cee594e15e2b631ac8da31963c42078c98dbbb4
+    [user_phone] => 5631234567
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: h@g.com
+User Found - Email: h@g.com, Role: provider
+Password Verified Successfully for h@g.com
+Before Destroy: Array
+(
+    [user_id] => 15
+    [role] => provider
+    [email] => h@g.com
+    [csrf_token] => 11e44b64f5f2aab865c7a4d02fc7026ccf7545a5c62726b983a7286a74e9e004
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 21
+    [role] => provider
+    [email] => p@g.com
+    [csrf_token] => cfbcd8bb9c867a3d03b7273544ac223484c147eadcca927da1444d959689b976
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: h@g.com
+User Found - Email: h@g.com, Role: provider
+Password Verified Successfully for h@g.com
+Before Destroy: Array
+(
+    [user_id] => 15
+    [role] => provider
+    [email] => h@g.com
+    [csrf_token] => 927623e1fb535b3b9af859984a7df4bf3b8a5ed3c9b0e61cf435e124eea470e8
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 21
+    [role] => provider
+    [email] => p@g.com
+    [csrf_token] => 3d7af126db0b39de4ef65e187209f6f631cc3144668e605c7a85307600f98ace
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: h@g.com
+User Found - Email: h@g.com, Role: provider
+Password Verified Successfully for h@g.com
+Before Destroy: Array
+(
+    [user_id] => 15
+    [role] => provider
+    [email] => h@g.com
+    [csrf_token] => 5f8c725c52f46e9c8bf4451d3e80621ad8513c8d1933be5ec9a1b9b34555423e
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 21
+    [role] => provider
+    [email] => p@g.com
+    [csrf_token] => 2b62a9d5693af580cc5f1221d179935bcf35730ea6abb4d93e7de06b1d9f8406
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 21
+    [role] => provider
+    [email] => p@g.com
+    [csrf_token] => 74457e25d88c6b9e5ccde62b7f5c37de7976d607453ff2e0cca07b6212bdc027
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 2
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 22
+    [role] => provider
+    [email] => p@g.com
+    [csrf_token] => 9dd365d91d2ac958503a3a59be9e1c11504828c85dbb984ac1cc0f82d9b24566
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 2
+    [csrf_token] => d06961257f5ab8187908fd7990996748a1662dc6619c76503a32d15b44e7386a
+    [user_phone] => 9012345678
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 22
+    [role] => provider
+    [email] => p@g.com
+    [csrf_token] => c0af3a5b68187499ee43d804ebf42baf4b6f336e465af64a613f35b53fca0073
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 22
+    [role] => provider
+    [email] => p@g.com
+    [csrf_token] => a6ecf9adc983873c2a56a6e4630d51a34c3ef521d54f8c4ea1b21913f4ee3350
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 2
+    [csrf_token] => 091cc5d8afe87d4bdf569ae8d740468a48c402b42b5ab5b64fae4452c0ad9e85
+    [user_phone] => 9012345678
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [user_id] => 22
+    [role] => provider
+    [email] => p@g.com
+    [csrf_token] => e97c4c04e3e1b82b2f89977917acd39eb4ba777f3adbf6a3b499ea47ae5edfdf
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: hh@g.com
+User Found - Email: hh@g.com, Role: customer
+Password Verified Successfully for hh@g.com
+Before Destroy: Array
+(
+    [user_id] => 24
+    [role] => customer
+    [email] => hh@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Before Destroy: Array
+(
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Before Destroy: Array
+(
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [last_service_id] => 1
+    [csrf_token] => ca35fa608d8f928a14a518737fc68756e4f8523d9b0a642c02f7f4d0e650997d
+    [user_phone] => 9012345678
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+)
+
+After Destroy: Array
+(
+)
+
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Session State - Attempts: 5, Block Timestamp: 1743314009, Current Time: 1743315136
+Block Expired - Resetting Attempts and Timestamp
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Session State - Attempts: 1, Block Timestamp: 0, Current Time: 1743315146
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Session State - Attempts: 2, Block Timestamp: 0, Current Time: 1743315154
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+User Blocked - Attempts: 3, Block Timestamp: 1743315155
+Session State - Attempts: 3, Block Timestamp: 1743315155, Current Time: 1743315336
+Block Expired - Resetting Attempts and Timestamp
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743315352
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743315371
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743315378
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743315481
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743315481
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743315570
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743315602
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743315611
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743315645
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743315652
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743315687
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743315698
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Session State - Attempts: 1, Block Timestamp: 0, Current Time: 1743315703
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Session State - Attempts: 2, Block Timestamp: 0, Current Time: 1743315710
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+User Blocked - Attempts: 3, Block Timestamp: 1743315710
+Session State - Attempts: 3, Block Timestamp: 1743315710, Current Time: 1743315891
+Block Expired - Resetting Attempts and Timestamp
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743316541
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743316641
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743316649
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Session State - Attempts: 1, Block Timestamp: 0, Current Time: 1743316656
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743316659
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743316668
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743316673
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743316679
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 22
+    [role] => provider
+    [email] => p@g.com
+    [just_logged_in] => 1
+    [csrf_token] => 8d263c33380618d909aba15123e17efbd77fd6556e00938345f6036ce23fe757
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743316685
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743316698
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Session State - Attempts: 1, Block Timestamp: 0, Current Time: 1743316704
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Session State - Attempts: 2, Block Timestamp: 0, Current Time: 1743316710
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+User Blocked - Attempts: 3, Block Timestamp: 1743316710
+Session State - Attempts: 3, Block Timestamp: 1743316710, Current Time: 1743316891
+Block Expired - Resetting Attempts and Timestamp
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743317392
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 1
+    [csrf_token] => a7185d57347d9485603187ee0caf2c7a395dc78fec9edcf712846144e08b8174
+    [applied_coupon] => 
+    [cart_total] => 0
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743317566
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743317575
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743317782
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743317789
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743317973
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743317973
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743318008
+Login Attempt - Email: p@g.com
+User Found - Email: p@g.com, Role: provider
+Password Verified Successfully for p@g.com
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743400673
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743400785
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743400868
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Session State - Attempts: 1, Block Timestamp: 0, Current Time: 1743400876
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Session State - Attempts: 2, Block Timestamp: 0, Current Time: 1743400887
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+User Blocked - Attempts: 3, Block Timestamp: 1743400887
+Session State - Attempts: 3, Block Timestamp: 1743400887, Current Time: 1743400958
+Session State - Attempts: 3, Block Timestamp: 1743400887, Current Time: 1743401177
+Block Expired - Resetting Attempts and Timestamp
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743401496
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743401657
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743401685
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743401717
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743401749
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743401770
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743401791
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743401829
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743401853
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743401874
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743401894
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743401921
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743401940
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743402054
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743402107
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743402126
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743402152
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743402203
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743402223
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743402240
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743402256
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743402276
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743402292
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743402318
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743402351
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743402390
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743402402
+Login Attempt - Email: Mohit@gmail.com
+No User Found for Email: Mohit@gmail.com
+Session State - Attempts: 1, Block Timestamp: 0, Current Time: 1743402417
+Session State - Attempts: 1, Block Timestamp: 0, Current Time: 1743402438
+Session State - Attempts: 1, Block Timestamp: 0, Current Time: 1743402468
+Session State - Attempts: 1, Block Timestamp: 0, Current Time: 1743402482
+Session State - Attempts: 1, Block Timestamp: 0, Current Time: 1743402497
+Session State - Attempts: 1, Block Timestamp: 0, Current Time: 1743402517
+Session State - Attempts: 1, Block Timestamp: 0, Current Time: 1743402543
+Session State - Attempts: 1, Block Timestamp: 0, Current Time: 1743402570
+Session State - Attempts: 1, Block Timestamp: 0, Current Time: 1743402580
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743403139
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743403151
+Login Attempt - Email: jamis@gmail.com
+User Found - Email: jamis@gmail.com, Role: customer
+Password Verified Successfully for jamis@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 25
+    [role] => customer
+    [email] => jamis@gmail.com
+    [just_logged_in] => 1
+    [last_service_id] => 2
+    [csrf_token] => 583263ab38ce7a79decb264183a1d0c001c970543962a84280a22d354e0d83e5
+    [user_phone] => 8347279005
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743403504
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743403514
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743403827
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743403836
+Login Attempt - Email: jamis@gmail.com
+User Found - Email: jamis@gmail.com, Role: customer
+Password Verified Successfully for jamis@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 25
+    [role] => customer
+    [email] => jamis@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404048
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404054
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404067
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404072
+Login Attempt - Email: jamis@gmail.com
+User Found - Email: jamis@gmail.com, Role: customer
+Password Verified Successfully for jamis@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 25
+    [role] => customer
+    [email] => jamis@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404325
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404337
+Login Attempt - Email: j@g.com
+User Found - Email: j@g.com, Role: provider
+Password Verified Successfully for j@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 37
+    [role] => provider
+    [email] => j@g.com
+    [just_logged_in] => 1
+    [csrf_token] => 2f2c531676b8f407130400557a123a4824cb3c5591d3ac587603c008f3384d1a
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404385
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404399
+Login Attempt - Email: a@g.com
+User Found - Email: a@g.com, Role: provider
+Password Verified Successfully for a@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 41
+    [role] => provider
+    [email] => a@g.com
+    [just_logged_in] => 1
+    [csrf_token] => dca3d2cbfcf8231ae41ca38fb5ac255d53235a87a0f3861a926058f8869cc430
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404418
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404424
+Login Attempt - Email: b@g.com
+User Found - Email: b@g.com, Role: provider
+Password Verified Successfully for b@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 48
+    [role] => provider
+    [email] => b@g.com
+    [just_logged_in] => 1
+    [csrf_token] => 77dc02fb6565e9a15d66947d9a08c59bf1df740fe6446784a892e63065216a38
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404439
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404446
+Login Attempt - Email: c@g.com
+User Found - Email: c@g.com, Role: provider
+Password Verified Successfully for c@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 49
+    [role] => provider
+    [email] => c@g.com
+    [just_logged_in] => 1
+    [csrf_token] => 8a9cf1846abadabd2cc08415c6c0e2d62c18c6991c265253d4d893e3aecb4342
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404578
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404592
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404622
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404630
+Login Attempt - Email: c@g.com
+User Found - Email: c@g.com, Role: provider
+Password Verified Successfully for c@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 49
+    [role] => provider
+    [email] => c@g.com
+    [just_logged_in] => 1
+    [csrf_token] => 5b7121916448361b362d7a51acd353cf54498956ec1c51e3052a5cb32e994507
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404639
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404645
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404653
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404657
+Login Attempt - Email: c@g.com
+User Found - Email: c@g.com, Role: provider
+Password Verified Successfully for c@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 49
+    [role] => provider
+    [email] => c@g.com
+    [just_logged_in] => 1
+    [csrf_token] => ecc59cae225f87f055413488f6b45faf0e79c5a82a47fd33e36aedaa49406b14
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404723
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404730
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404751
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404761
+Login Attempt - Email: d@g.com
+User Found - Email: d@g.com, Role: provider
+Password Verified Successfully for d@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 50
+    [role] => provider
+    [email] => d@g.com
+    [just_logged_in] => 1
+    [csrf_token] => 505fcf3ceceb15cf9cf85e12a6bea66c1be8d4371128e5b0377fe6435dad0aa8
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404790
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404798
+Login Attempt - Email: d@g.com
+User Found - Email: d@g.com, Role: provider
+Password Verified Successfully for d@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 50
+    [role] => provider
+    [email] => d@g.com
+    [just_logged_in] => 1
+    [csrf_token] => f974550a19fa978c3ba773bc766aba932f73f4ace2a3d8ecca435349dd7d0d6e
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404812
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404820
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404827
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404842
+Login Attempt - Email: r@g.com
+User Found - Email: r@g.com, Role: provider
+Password Verified Successfully for r@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 39
+    [role] => provider
+    [email] => r@g.com
+    [just_logged_in] => 1
+    [csrf_token] => 52073fcdc2449f6cb7b45152a97d9e4f61a6cb76da6bf03d09a81e75a568b8f6
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404857
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404869
+Login Attempt - Email: s@g.com
+User Found - Email: s@g.com, Role: provider
+Password Verified Successfully for s@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 43
+    [role] => provider
+    [email] => s@g.com
+    [just_logged_in] => 1
+    [csrf_token] => 1d31ba07db80578b38d8d01a47e276f7887f4c374dedb21581636088efdbae7a
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404915
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404922
+Login Attempt - Email: r@g.com
+User Found - Email: r@g.com, Role: provider
+Password Verification Failed for r@g.com
+Session State - Attempts: 1, Block Timestamp: 0, Current Time: 1743404929
+Login Attempt - Email: r@g.com
+User Found - Email: r@g.com, Role: provider
+Password Verified Successfully for r@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 39
+    [role] => provider
+    [email] => r@g.com
+    [just_logged_in] => 1
+    [csrf_token] => 3a70b7fd65767736dd4308aa35f268e7cfa0aef7bfd000906da5921be63538b4
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404935
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404942
+Login Attempt - Email: r@g.com
+User Found - Email: r@g.com, Role: provider
+Password Verified Successfully for r@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 39
+    [role] => provider
+    [email] => r@g.com
+    [just_logged_in] => 1
+    [csrf_token] => 85d0fb9dc33bbc88ea1be97c3557dfc7a5a63bb51f1b06b7778ba7d7ddf457b3
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404967
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743404982
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405200
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405206
+Login Attempt - Email: r@g.com
+User Found - Email: r@g.com, Role: provider
+Password Verified Successfully for r@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 39
+    [role] => provider
+    [email] => r@g.com
+    [just_logged_in] => 1
+    [csrf_token] => 4f3d37897daca03a0a142ab67ec953ec5f9d29cdf3264d4e4f73f791a240f481
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405210
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405216
+Login Attempt - Email: r@g.com
+User Found - Email: r@g.com, Role: provider
+Password Verified Successfully for r@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 39
+    [role] => provider
+    [email] => r@g.com
+    [just_logged_in] => 1
+    [csrf_token] => 9380dc9829e70311e9552b36cc5c6f69e104a36dc6689f4797fa4371601a0bfc
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405220
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405226
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405245
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405266
+Login Attempt - Email: jamis@gmail.com
+User Found - Email: jamis@gmail.com, Role: customer
+Password Verified Successfully for jamis@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 25
+    [role] => customer
+    [email] => jamis@gmail.com
+    [just_logged_in] => 1
+    [last_service_id] => 9
+    [csrf_token] => dfdb6337ef0dc410afbc403f401b6549a249b3c7dcb5b0493578c512f27985b3
+    [user_phone] => 8347279005
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405315
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405323
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405443
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405453
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405458
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405463
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405635
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405641
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405646
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405651
+Login Attempt - Email: jamis@gmail.com
+User Found - Email: jamis@gmail.com, Role: customer
+Password Verified Successfully for jamis@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 25
+    [role] => customer
+    [email] => jamis@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405757
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405757
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405796
+Login Attempt - Email: jamis@gmail.com
+User Found - Email: jamis@gmail.com, Role: customer
+Password Verified Successfully for jamis@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 25
+    [role] => customer
+    [email] => jamis@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405948
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743405954
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743406029
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743406036
+Login Attempt - Email: jamis@gmail.com
+User Found - Email: jamis@gmail.com, Role: customer
+Password Verified Successfully for jamis@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 25
+    [role] => customer
+    [email] => jamis@gmail.com
+    [just_logged_in] => 1
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743406582
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743406582
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743406818
+Login Attempt - Email: jamis@gmail.com
+User Found - Email: jamis@gmail.com, Role: customer
+Password Verified Successfully for jamis@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 25
+    [role] => customer
+    [email] => jamis@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743406913
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743406913
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743408180
+Login Attempt - Email: jamis@gmail.com
+User Found - Email: jamis@gmail.com, Role: customer
+Password Verified Successfully for jamis@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 25
+    [role] => customer
+    [email] => jamis@gmail.com
+    [just_logged_in] => 1
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743408340
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743408340
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743408508
+Login Attempt - Email: jamis@gmail.com
+User Found - Email: jamis@gmail.com, Role: customer
+Password Verified Successfully for jamis@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 25
+    [role] => customer
+    [email] => jamis@gmail.com
+    [just_logged_in] => 1
+    [cart] => Array
+        (
+            [9] => Array
+                (
+                    [name] => Tap Repair
+                    [price] => 179.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743408688
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743408688
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743410628
+Login Attempt - Email: jamis@gmail.com
+User Found - Email: jamis@gmail.com, Role: customer
+Password Verified Successfully for jamis@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 25
+    [role] => customer
+    [email] => jamis@gmail.com
+    [just_logged_in] => 1
+    [last_service_id] => 1
+    [csrf_token] => e2cc1e9494ef1eb3571c49c7663cf1b843943d70ace80eb3a832f924d7bfa056
+    [user_phone] => 8347279005
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743412022
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743412022
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743412324
+Login Attempt - Email: b@g.com
+User Found - Email: b@g.com, Role: provider
+Password Verified Successfully for b@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 48
+    [role] => provider
+    [email] => b@g.com
+    [just_logged_in] => 1
+    [csrf_token] => e2cdc11481d74bc2949cd6cbf058c74983a7408134f76ae84fd88f799d920f3d
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743412364
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743412377
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743412399
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743412404
+Login Attempt - Email: c@g.com
+User Found - Email: c@g.com, Role: provider
+Password Verified Successfully for c@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 49
+    [role] => provider
+    [email] => c@g.com
+    [just_logged_in] => 1
+    [csrf_token] => 52c2de34a897a0a1018917b033337aac98b6c7e8b3a240fefe55d6c822e9dc9a
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743412726
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743412847
+Login Attempt - Email: jamis@gmail.com
+User Found - Email: jamis@gmail.com, Role: customer
+Password Verified Successfully for jamis@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 25
+    [role] => customer
+    [email] => jamis@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743413069
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743413070
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743962619
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743962628
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743962651
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743962659
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verification Failed for n@g.com
+Session State - Attempts: 1, Block Timestamp: 0, Current Time: 1743962675
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743962690
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743962707
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743962804
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1743962804
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744000911
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744000922
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744001386
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744001434
+Login Attempt - Email: c@g.com
+User Found - Email: c@g.com, Role: provider
+Password Verified Successfully for c@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 49
+    [role] => provider
+    [email] => c@g.com
+    [just_logged_in] => 1
+    [csrf_token] => b061f1bc0bf7f01e4b98c3935e14031f49985d28214f3c2d12e4286b6d6ee4bd
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744001586
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744001763
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744001793
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744001802
+Login Attempt - Email: c@g.com
+User Found - Email: c@g.com, Role: provider
+Password Verified Successfully for c@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 49
+    [role] => provider
+    [email] => c@g.com
+    [just_logged_in] => 1
+    [csrf_token] => 51c495747d33ade11ba61bdf188d9bcfd9e0ed613322d3dd945dced65750f3cb
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744001805
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744001812
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+    [last_service_id] => 1
+    [csrf_token] => 0da6c76325d3dbee2bff4618cebde74a204dcb41617d3c1dbb127197f51dd74a
+    [user_phone] => 9012345678
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744001878
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744001886
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744001934
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744002013
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744002024
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744002024
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744002037
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744002437
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744002437
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744002484
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744002496
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744002976
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744003013
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744004994
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 2
+    [csrf_token] => 7fb5df455fd2262b0349c81c35c1e30823d1517e52e20a25b6ab6d4b94d5d636
+    [applied_coupon] => 
+    [cart_total] => 0
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744005034
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744005129
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Before Destroy: Array
+(
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744005153
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744005153
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744005153
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744005153
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744005167
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744005228
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744005239
+Login Attempt - Email: c@g.com
+User Found - Email: c@g.com, Role: provider
+Password Verified Successfully for c@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 49
+    [role] => provider
+    [email] => c@g.com
+    [just_logged_in] => 1
+    [csrf_token] => ba231f440830c66502273c5feb7c64bcce4d21bcb6db7fc541adf51358211205
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744005277
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008404
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008450
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [csrf_token] => 65f37dd1ba9939667044d3b404457f2c5bc814ca787bd13f6999150e05dcedfb
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+    [cart] => Array
+        (
+        )
+
+    [last_service_id] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008514
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008538
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008580
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008640
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008649
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+)
+
+After Destroy: Array
+(
+)
+
+Before Destroy: Array
+(
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008650
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008650
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008650
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008650
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008667
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Before Destroy: Array
+(
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008677
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008677
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008677
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008677
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008715
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008732
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008744
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Before Destroy: Array
+(
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008763
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008763
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008763
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744008763
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744009620
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744009633
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744009725
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744009945
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744009958
+Login Attempt - Email: jamis@gmail.com
+User Found - Email: jamis@gmail.com, Role: customer
+Password Verified Successfully for jamis@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 25
+    [role] => customer
+    [email] => jamis@gmail.com
+    [just_logged_in] => 1
+    [cart] => Array
+        (
+            [9] => Array
+                (
+                    [name] => Tap Repair
+                    [price] => 179.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 1
+    [csrf_token] => 9a32eb1aa749f301708d505733b11f09c9e1b331c06f19538d67d72be222008d
+    [applied_coupon] => Array
+        (
+            [code] => new20
+            [discount_amount] => 35.8
+        )
+
+    [cart_total] => 143.2
+    [selected_time] => 09:00 - 12:00
+    [selected_day] => Monday
+    [user_address] => 2/862-863Hiramodi StreetSagrampura
+    [user_phone] => 8347279005
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744010050
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744010062
+Login Attempt - Email: c@g.com
+User Found - Email: c@g.com, Role: provider
+Password Verified Successfully for c@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 49
+    [role] => provider
+    [email] => c@g.com
+    [just_logged_in] => 1
+    [csrf_token] => 0774e24b7de9c47c401971261f24ea887b488939e5b4348d82141256990f0d46
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744010104
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744010115
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 10
+    [role] => admin
+    [email] => admin@gmail.com
+    [just_logged_in] => 1
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744010144
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744051050
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744051058
+Login Attempt - Email: n@g.com
+User Found - Email: n@g.com, Role: customer
+Password Verified Successfully for n@g.com
+Before Destroy: Array
+(
+    [login_attempts] => 0
+    [block_timestamp] => 0
+    [user_id] => 16
+    [role] => customer
+    [email] => n@g.com
+    [just_logged_in] => 1
+    [cart] => Array
+        (
+            [9] => Array
+                (
+                    [name] => Tap Repair
+                    [price] => 179.00
+                    [quantity] => 1
+                )
+
+        )
+
+    [last_service_id] => 1
+    [csrf_token] => ccd7f43854b5bda6af2fde5cb92018c9616745a882f08fa4f3075fd93ee1f7ad
+    [applied_coupon] => Array
+        (
+            [code] => new50
+            [discount_amount] => 89.5
+        )
+
+    [cart_total] => 89.5
+    [user_address] => 56, Silver Heights, Vesu, Surat, Gujarat
+    [user_phone] => 9012345678
+    [selected_time] => 09:00 - 12:00
+    [selected_day] => Monday
+)
+
+After Destroy: Array
+(
+)
+
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744051082
+Session State - Attempts: 0, Block Timestamp: 0, Current Time: 1744051091
+Login Attempt - Email: admin@gmail.com
+User Found - Email: admin@gmail.com, Role: admin
+Password Verified Successfully for admin@gmail.com

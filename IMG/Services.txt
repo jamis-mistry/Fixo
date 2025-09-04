@@ -1,0 +1,150 @@
+ Plumbing 🔧 (<i class="fas fa-wrench"></i>)
+Faucet installation and repair
+Pipe leakage fixing
+Drain cleaning and unclogging
+Water heater installation and repair
+2. Electrical Services ⚡ (<i class="fas fa-bolt"></i>)
+Wiring and rewiring
+Fan and light installation
+Power backup and inverter installation
+Electrical appliance repair
+3. Home Cleaning 🧹 (<i class="fas fa-broom"></i>)
+Deep cleaning (kitchen, bathroom, bedroom, living room)
+Carpet and sofa cleaning
+Floor and tiles cleaning
+Office and commercial cleaning
+4. Pest Control 🐜 (<i class="fas fa-bug"></i>)
+Cockroach, ant, and mosquito control
+Termite treatment
+Bed bug and rodent removal
+Herbal and chemical pest control
+5. Carpentry 🪚 (<i class="fas fa-hammer"></i>)
+Furniture repair and assembly
+Door and window fixing
+Wooden flooring and polishing
+Custom furniture making
+6. Painting Services 🎨 (<i class="fas fa-paint-roller"></i>)
+Interior and exterior painting
+Waterproofing and wall treatment
+Texture and stencil painting
+Metal and wood painting
+7. Appliance Repair ⚙️ (<i class="fas fa-tools"></i>)
+Refrigerator and washing machine repair
+AC servicing and repair
+Microwave and oven repair
+TV and home theater repair
+8. Home Shifting & Movers 🚚 (<i class="fas fa-truck-moving"></i>)
+Local and long-distance shifting
+Packing and unpacking services
+Furniture disassembly and reassembly
+Office and commercial shifting
+9. Beauty & Salon Services 💇‍♀️ (<i class="fas fa-cut"></i>)
+Haircut, styling, and coloring
+Facial, waxing, and threading
+Manicure and pedicure
+Bridal and party makeup
+10. AC Services ❄️ (<i class="fas fa-snowflake"></i>)
+AC installation and uninstallation
+Gas refilling and cooling services
+AC servicing and maintenance
+AC repair for all brands
+11. RO & Water Purifier Services 💧 (<i class="fas fa-tint"></i>)
+RO installation and maintenance
+Water filter cleaning and replacement
+UV and UF filter servicing
+Leakage and pressure adjustment
+12. Home Automation & Security 🏠 (<i class="fas fa-shield-alt"></i>)
+CCTV installation and repair
+Smart lock and doorbell setup
+Home automation system installation
+Alarm and security system repair
+Laundry & Dry Cleaning 🧺 (<i class="fas fa-tshirt"></i>)
+Washing and ironing services
+Dry cleaning for delicate fabrics
+Carpet and curtain cleaning
+Shoe and bag cleaning
+14. Handyman Services 🔩 (<i class="fas fa-screwdriver-wrench"></i>)
+Minor home repairs
+Wall mounting (TV, shelves, mirrors)
+Curtain and blinds installation
+Door lock repair and installation
+15. Gardening & Landscaping 🌿 (<i class="fas fa-seedling"></i>)
+Lawn mowing and maintenance
+Planting and garden setup
+Tree trimming and removal
+Organic gardening solutions
+16. Packers & Movers 📦 (<i class="fas fa-box"></i>)
+Household shifting services
+Office relocation
+Packing and unpacking assistance
+Vehicle transport
+17. Car Washing & Detailing 🚗 (<i class="fas fa-car"></i>)
+Interior and exterior car cleaning
+Car polishing and waxing
+Upholstery and seat cleaning
+Mobile car wash at home
+18. Smart Home Installation 🏡 (<i class="fas fa-lightbulb"></i>)
+Smart lighting setup
+Home automation systems
+Alexa & Google Home integration
+Smart thermostat installation
+19. Massage & Spa at Home 💆‍♂️ (<i class="fas fa-spa"></i>)
+Full-body massage
+Aromatherapy and deep tissue massage
+Foot and head massage
+Stress-relief therapy
+20. Geyser Repair & Installation 🔥 (<i class="fas fa-burn"></i>)
+New geyser installation
+Leakage and heating issue repair
+Regular maintenance and cleaning
+Thermostat and element replacement
+21. Sofa & Carpet Cleaning 🛋️ (<i class="fas fa-couch"></i>)
+Deep sofa shampooing
+Stain and odor removal
+Carpet steam cleaning
+Upholstery maintenance
+22. Home Deep Sanitization 🦠 (<i class="fas fa-pump-soap"></i>)
+Full home sanitization
+Anti-bacterial and anti-viral treatment
+Disinfection of high-touch areas
+Office and workspace sanitization
+23. Elderly Care Services 👵 (<i class="fas fa-hand-holding-heart"></i>)
+Home nursing care
+Physiotherapy at home
+Assistance for daily activities
+Medication and health monitoring
+24. Tutor & Coaching Services 📚 (<i class="fas fa-chalkboard-teacher"></i>)
+Home tuition for school subjects
+Competitive exam preparation
+Online tutoring services
+Language and skill development
+25. Pet Care & Grooming 🐶 (<i class="fas fa-paw"></i>)
+Dog and cat grooming
+Pet training services
+Veterinary home visits
+Pet boarding and daycare
+26. Event & Party Planning 🎉 (<i class="fas fa-birthday-cake"></i>)
+Birthday and wedding planning
+Corporate event management
+Decoration and catering services
+Photography and entertainment
+27. Fitness & Yoga Trainers 🏋️ (<i class="fas fa-dumbbell"></i>)
+Personal fitness training
+Yoga and meditation sessions
+Home workout plans
+Weight loss and diet consultation
+28. CCTV & Security System Services 🎥 (<i class="fas fa-video"></i>)
+CCTV camera installation
+Video door phone setup
+Burglar alarm and security system installation
+Remote monitoring setup
+29. Cooking & Chef Services 🍽️ (<i class="fas fa-utensils"></i>)
+Home chef services
+Daily meal preparation
+Special occasion catering
+Custom meal planning
+30. IT & Computer Repair 💻 (<i class="fas fa-laptop"></i>)
+Laptop and desktop repair
+Software installation and troubleshooting
+Wi-Fi and network setup
+Data recovery and virus removal

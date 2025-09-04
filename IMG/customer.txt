@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Amit Patel",
+    "address": "102, Green Avenue, Adajan, Surat, Gujarat",
+    "phone": "+91 98765 43210"
+  },
+  {
+    "name": "Sneha Shah",
+    "address": "56, Silver Heights, Vesu, Surat, Gujarat",
+    "phone": "+91 90123 45678"
+  },
+  {
+    "name": "Raj Mehta",
+    "address": "78, Lotus Residency, Pal, Surat, Gujarat",
+    "phone": "+91 98234 56789"
+  },
+  {
+    "name": "Priya Desai",
+    "address": "Flat 203, Sunshine Tower, Katargam, Surat, Gujarat",
+    "phone": "+91 91234 67890"
+  },
+  {
+    "name": "Vikram Joshi",
+    "address": "B-12, Royal Enclave, Varachha, Surat, Gujarat",
+    "phone": "+91 97865 43212"
+  }
+]
